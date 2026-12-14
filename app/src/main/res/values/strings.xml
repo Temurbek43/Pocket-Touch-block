@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket Touch Lock</string>
+    <string name="tile_label">Qora ekran</string>
+    <string name="tile_subtitle_on">Yoqilgan</string>
+    <string name="tile_subtitle_off">O'chirilgan</string>
+    <string name="tile_subtitle_permission">Ruxsat kerak</string>
+
+    <string name="status_active">Qora ekran faol</string>
+    <string name="status_inactive">Qora ekran o'chirilgan</string>
+
+    <string name="action_lock_screen">Qora ekranni yoqish</string>
+    <string name="action_unlock_screen">Qulfdan chiqarish</string>
+    <string name="action_stop_service">To'xtatish</string>
+    <string name="action_grant">Ruxsat berish</string>
+    <string name="action_configure">Sozlash</string>
+    <string name="action_add_quick_tile">Bildirishnoma paneliga qo'shish</string>
+
+    <string name="section_quick_tile">Bildirishnoma paneli ikonchasi</string>
+    <string name="quick_tile_description">YouTube yoki boshqa ilova ichida bildirishnoma pardasini tushirib, "Qora ekran" tugmasini bosing. Sensor bloklanadi, bildirishnoma va navigatsiya paneli esa ishlab turadi.</string>
+
+    <string name="section_permissions">Ruxsatnomalar</string>
+    <string name="perm_overlay_title">Boshqa ilovalar ustidan ko'rsatish</string>
+    <string name="perm_notification_title">Bildirishnomalar</string>
+    <string name="perm_battery_title">Batareya cheklovidan chiqarish</string>
+    <string name="perm_granted">Berilgan</string>
+    <string name="perm_required">Majburiy</string>
+    <string name="perm_recommended">Tavsiya etiladi</string>
+
+    <string name="section_settings">Sozlamalar</string>
+    <string name="setting_unlock_mode">Qulfdan chiqarish usuli</string>
+    <string name="unlock_mode_double_tap">2 marta tez bosish (Double-Tap)</string>
+    <string name="unlock_mode_long_press">Bosib turish (Long-Press)</string>
+    <string name="setting_dim_brightness">Yorqinlikni minimalga tushirish</string>
+    <string name="setting_keep_screen_on">Ekranni uyquga ketkazmaslik</string>
+    <string name="setting_show_clock">Tekkanda soatni ko'rsatish</string>
+    <string name="setting_auto_unlock_call">Qo'ng'iroq kelganda avtomatik ochish</string>
+
+    <string name="overlay_hint_double_tap">Ochish uchun 2 marta tez bosing</string>
+    <string name="overlay_hint_long_press">Ochish uchun bosib turing</string>
+
+    <string name="notification_channel_name">Qora ekran xizmati</string>
+    <string name="notification_channel_desc">Qora ekran qoplamasini tezkor boshqarish bildirishnomasi</string>
+    <string name="notification_text_locked">Ekran qulflangan — ochish uchun 2 marta bosing</string>
+    <string name="notification_text_ready">Tezkor yoqish uchun tugmani bosing</string>
+
+    <string name="toast_grant_overlay_first">Avval "Boshqa ilovalar ustidan ko'rsatish" ruxsatini bering</string>
+    <string name="toast_tile_added">"Qora ekran" tugmasi bildirishnoma paneliga qo'shildi</string>
+    <string name="toast_tile_already_added">"Qora ekran" tugmasi allaqachon panelda mavjud</string>
+    <string name="toast_tile_manual_hint">Bildirishnoma pardasini tushirib, tahrirlash (qalam) orqali "Qora ekran"ni qo'shing</string>
+</resources>
