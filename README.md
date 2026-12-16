@@ -57,3 +57,9 @@ git add .
 git commit -m "feat: add Pocket Touch Lock Android app (overlay, quick settings tile, settings)"
 git push origin main
 ```
+
+## Mualliflar (Authors)
+
+- **Seyitkamilov Temurbek** — loyiha egasi ([@Temurbek43](https://github.com/Temurbek43))
+- **Jumanazarova Anabibi** — hammuallif (collaborator)
+- **Omonova Sabina** — hammuallif
